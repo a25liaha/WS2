@@ -307,7 +307,7 @@
 			<value>4</value>
 		</property>
 		<property name="length">
-			<value>36</value>
+			<value>35.831517587106269</value>
 		</property>
 		<relationship name="audioFile">
 			<destination>{11f982e3-87db-4820-a996-d9408252236d}</destination>
