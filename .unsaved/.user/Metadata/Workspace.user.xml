@@ -9,6 +9,12 @@
 		</relationship>
 	</object>
 	<object class="ProjectSettings" id="{563d6785-8bc3-49eb-b5c8-64d105aed23d}">
+		<property name="openWindows">
+			<value>Event Editor 1</value>
+		</property>
+		<property name="windowLayout">
+			<value>AAAAAQAAABwARQB2AGUAbgB0ACAARQBkAGkAdABvAHIAIAAxAAAAQgHZ0MsAAwAAAAAAAAAAAB4AAAd/AAAD3QAAAoAAAAEOAAAGmwAAApkAAAAAAgAAAAeAAAAAAAAAADoAAAd/AAAD3Q==</value>
+		</property>
 		<relationship name="activePlatform">
 			<destination>{f93bbe5a-aa28-49b1-b19a-b654f217f3a2}</destination>
 		</relationship>
