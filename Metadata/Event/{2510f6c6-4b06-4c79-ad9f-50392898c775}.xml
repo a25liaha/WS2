@@ -2,7 +2,7 @@
 <objects serializationModel="Studio.02.03.00">
 	<object class="Event" id="{2510f6c6-4b06-4c79-ad9f-50392898c775}">
 		<property name="name">
-			<value>MusicTheme2</value>
+			<value>MusicTheme1</value>
 		</property>
 		<property name="outputFormat">
 			<value>1</value>
