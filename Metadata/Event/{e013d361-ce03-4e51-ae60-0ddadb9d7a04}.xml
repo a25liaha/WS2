@@ -138,6 +138,7 @@
 	</object>
 	<object class="MixerBusEffectChain" id="{bfe2d26c-3d73-4131-afa4-35dc5c75589b}">
 		<relationship name="effects">
+			<destination>{00b1e6e2-8bbd-4999-920a-b0daa212e463}</destination>
 			<destination>{76c57117-9028-42b3-945f-054c66964562}</destination>
 		</relationship>
 	</object>
@@ -151,6 +152,11 @@
 			<destination>{2b178aa2-eff2-4620-a04e-d68941c27043}</destination>
 			<destination>{c653c215-ff03-434e-a730-17989ec1a728}</destination>
 		</relationship>
+	</object>
+	<object class="GainEffect" id="{00b1e6e2-8bbd-4999-920a-b0daa212e463}">
+		<property name="gain">
+			<value>10</value>
+		</property>
 	</object>
 	<object class="MixerBusFader" id="{76c57117-9028-42b3-945f-054c66964562}" />
 	<object class="AutomationPoint" id="{2b178aa2-eff2-4620-a04e-d68941c27043}">
